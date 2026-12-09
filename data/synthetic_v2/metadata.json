@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "seed": 42,
+  "sizes": {
+    "train": 8000,
+    "validation": 1000,
+    "test": 1000
+  },
+  "split_policy": "Explicit parameter tuples grouped across splits; default/partial targets may overlap intentionally. Templates held out; not an unseen-object test."
+}

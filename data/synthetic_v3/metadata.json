@@ -1,0 +1,142 @@
+{
+  "version": 3,
+  "seed": 42,
+  "splits": {
+    "train": {
+      "count": 19200,
+      "languages": {
+        "en": 9600,
+        "es": 9600
+      },
+      "categories": {
+        "TOWER": 728,
+        "STAIRS": 728,
+        "DOORWAY": 727,
+        "TREE": 727,
+        "CHAIR": 727,
+        "CRATE": 727,
+        "ROCK": 727,
+        "SPHERE": 727,
+        "CAPSULE": 728,
+        "CONE": 727,
+        "CYLINDER": 728,
+        "UNSUPPORTED": 1746,
+        "LAMP": 727,
+        "CHEST": 728,
+        "HOUSE": 727,
+        "FENCE": 727,
+        "BOX": 727,
+        "BRIDGE": 727,
+        "TRAFFIC_CONE": 727,
+        "CART": 727,
+        "BENCH": 728,
+        "WEDGE": 727,
+        "BARREL": 727,
+        "TABLE": 727,
+        "WALL": 727
+      },
+      "profiles": {
+        "small": 1381,
+        "partial": 2682,
+        "default": 4155,
+        "explicit": 5306,
+        "tall": 1193,
+        "wide": 1359,
+        "unsupported": 1746,
+        "large": 1378
+      },
+      "unique_prompts": 13809
+    },
+    "validation": {
+      "count": 2400,
+      "languages": {
+        "es": 1200,
+        "en": 1200
+      },
+      "categories": {
+        "TRAFFIC_CONE": 90,
+        "CHAIR": 91,
+        "CAPSULE": 91,
+        "CHEST": 91,
+        "UNSUPPORTED": 219,
+        "CART": 91,
+        "STAIRS": 91,
+        "WALL": 91,
+        "TABLE": 91,
+        "ROCK": 90,
+        "HOUSE": 91,
+        "BRIDGE": 91,
+        "SPHERE": 91,
+        "DOORWAY": 91,
+        "FENCE": 91,
+        "CONE": 91,
+        "WEDGE": 91,
+        "CYLINDER": 91,
+        "LAMP": 91,
+        "BARREL": 91,
+        "CRATE": 91,
+        "BENCH": 91,
+        "BOX": 90,
+        "TREE": 91,
+        "TOWER": 91
+      },
+      "profiles": {
+        "partial": 346,
+        "explicit": 707,
+        "default": 517,
+        "unsupported": 219,
+        "tall": 130,
+        "wide": 165,
+        "small": 156,
+        "large": 160
+      },
+      "unique_prompts": 1637
+    },
+    "test": {
+      "count": 2400,
+      "languages": {
+        "en": 1200,
+        "es": 1200
+      },
+      "categories": {
+        "UNSUPPORTED": 219,
+        "TRAFFIC_CONE": 90,
+        "CHEST": 91,
+        "BARREL": 91,
+        "TOWER": 91,
+        "BOX": 90,
+        "TABLE": 91,
+        "BRIDGE": 91,
+        "CART": 91,
+        "CHAIR": 91,
+        "CRATE": 91,
+        "TREE": 91,
+        "BENCH": 91,
+        "WEDGE": 91,
+        "HOUSE": 91,
+        "CONE": 91,
+        "CYLINDER": 91,
+        "SPHERE": 91,
+        "FENCE": 91,
+        "ROCK": 90,
+        "DOORWAY": 91,
+        "WALL": 91,
+        "LAMP": 91,
+        "CAPSULE": 91,
+        "STAIRS": 91
+      },
+      "profiles": {
+        "unsupported": 219,
+        "large": 177,
+        "partial": 330,
+        "explicit": 668,
+        "small": 167,
+        "default": 503,
+        "tall": 148,
+        "wide": 188
+      },
+      "unique_prompts": 1849
+    }
+  },
+  "limitations": "Synthetic templates; canonical defaults and some paraphrases overlap. Explicit and partial numeric tuples grouped by split. Not a test of unseen object families."
+}

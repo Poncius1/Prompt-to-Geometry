@@ -1,0 +1,6 @@
+HISTORICAL EVIDENCE — real results from the user's runs, not v3 results.
+01–03 and metrics.csv: log Texto pegado(20261208-214934).txt, commands evaluate.py --version 2 --model v1/v2 --limit 100 and --challenge.
+The old evaluator calls category_correct_rate a category metric, but actually compares ordered primitive-command signatures. BENCH and BRIDGE can share a signature. Charts therefore label it a signature proxy, not semantic fidelity.
+04 and neural_pilot.csv: user terminal output from compare_neural.py --limit 1 --steps 16 --budget 2000. One sample; no controlled timing comparison. Shap-E scheduler displayed 31 iterations for the 16-step setting.
+05: original v1 training loss screenshot, supplied by the user; no underlying numerical points were reconstructed.
+The v3 results do not exist until training and evaluation run locally. No claim of v3 superiority is made.

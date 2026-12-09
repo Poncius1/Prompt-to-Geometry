@@ -1,0 +1,451 @@
+{
+  "synthetic_v2_v1": {
+    "valid_rate": 0.21,
+    "compiled_rate": 0.21,
+    "category_correct_rate": 0.15,
+    "exact_match_rate": 0.09,
+    "samples": 100,
+    "mean_inference_seconds": 0.2854325260000041,
+    "extent_mae_m_correct_category": 0.10567999999999997,
+    "extent_mae_sample_count": 15,
+    "groups": {
+      "language:en": {
+        "samples": 45,
+        "valid_rate": 0.37777777777777777,
+        "compiled_rate": 0.37777777777777777,
+        "category_correct_rate": 0.3111111111111111,
+        "exact_match_rate": 0.2
+      },
+      "language:es": {
+        "samples": 55,
+        "valid_rate": 0.07272727272727272,
+        "compiled_rate": 0.07272727272727272,
+        "category_correct_rate": 0.01818181818181818,
+        "exact_match_rate": 0.0
+      },
+      "profile:default": {
+        "samples": 9,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "profile:explicit": {
+        "samples": 44,
+        "valid_rate": 0.38636363636363635,
+        "compiled_rate": 0.38636363636363635,
+        "category_correct_rate": 0.29545454545454547,
+        "exact_match_rate": 0.20454545454545456
+      },
+      "profile:large": {
+        "samples": 7,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "profile:partial": {
+        "samples": 17,
+        "valid_rate": 0.17647058823529413,
+        "compiled_rate": 0.17647058823529413,
+        "category_correct_rate": 0.11764705882352941,
+        "exact_match_rate": 0.0
+      },
+      "profile:small": {
+        "samples": 11,
+        "valid_rate": 0.09090909090909091,
+        "compiled_rate": 0.09090909090909091,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "profile:tall": {
+        "samples": 5,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "profile:wide": {
+        "samples": 7,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:BENCH": {
+        "samples": 4,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:BOX": {
+        "samples": 3,
+        "valid_rate": 0.3333333333333333,
+        "compiled_rate": 0.3333333333333333,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:BRIDGE": {
+        "samples": 6,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:CAPSULE": {
+        "samples": 8,
+        "valid_rate": 0.25,
+        "compiled_rate": 0.25,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:CART": {
+        "samples": 5,
+        "valid_rate": 0.4,
+        "compiled_rate": 0.4,
+        "category_correct_rate": 0.4,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:CONE": {
+        "samples": 11,
+        "valid_rate": 0.36363636363636365,
+        "compiled_rate": 0.36363636363636365,
+        "category_correct_rate": 0.36363636363636365,
+        "exact_match_rate": 0.2727272727272727
+      },
+      "asset_category:CYLINDER": {
+        "samples": 10,
+        "valid_rate": 0.1,
+        "compiled_rate": 0.1,
+        "category_correct_rate": 0.1,
+        "exact_match_rate": 0.1
+      },
+      "asset_category:DOORWAY": {
+        "samples": 5,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:SPHERE": {
+        "samples": 9,
+        "valid_rate": 0.3333333333333333,
+        "compiled_rate": 0.3333333333333333,
+        "category_correct_rate": 0.3333333333333333,
+        "exact_match_rate": 0.1111111111111111
+      },
+      "asset_category:STAIRS": {
+        "samples": 7,
+        "valid_rate": 0.2857142857142857,
+        "compiled_rate": 0.2857142857142857,
+        "category_correct_rate": 0.2857142857142857,
+        "exact_match_rate": 0.14285714285714285
+      },
+      "asset_category:TABLE": {
+        "samples": 5,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TOWER": {
+        "samples": 9,
+        "valid_rate": 0.3333333333333333,
+        "compiled_rate": 0.3333333333333333,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TRAFFIC_CONE": {
+        "samples": 5,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TREE": {
+        "samples": 6,
+        "valid_rate": 0.0,
+        "compiled_rate": 0.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:WALL": {
+        "samples": 3,
+        "valid_rate": 0.3333333333333333,
+        "compiled_rate": 0.3333333333333333,
+        "category_correct_rate": 0.3333333333333333,
+        "exact_match_rate": 0.3333333333333333
+      },
+      "asset_category:WEDGE": {
+        "samples": 4,
+        "valid_rate": 0.5,
+        "compiled_rate": 0.5,
+        "category_correct_rate": 0.5,
+        "exact_match_rate": 0.5
+      }
+    }
+  },
+  "synthetic_v2_v2": {
+    "valid_rate": 1.0,
+    "compiled_rate": 1.0,
+    "category_correct_rate": 0.93,
+    "exact_match_rate": 0.55,
+    "samples": 100,
+    "mean_inference_seconds": 0.5191059100002531,
+    "extent_mae_m_correct_category": 0.1973584229390681,
+    "extent_mae_sample_count": 93,
+    "groups": {
+      "language:en": {
+        "samples": 45,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.9333333333333333,
+        "exact_match_rate": 0.5111111111111111
+      },
+      "language:es": {
+        "samples": 55,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.9272727272727272,
+        "exact_match_rate": 0.5818181818181818
+      },
+      "profile:default": {
+        "samples": 9,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.8888888888888888,
+        "exact_match_rate": 0.5555555555555556
+      },
+      "profile:explicit": {
+        "samples": 44,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.9318181818181818,
+        "exact_match_rate": 0.6363636363636364
+      },
+      "profile:large": {
+        "samples": 7,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.42857142857142855
+      },
+      "profile:partial": {
+        "samples": 17,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.9411764705882353,
+        "exact_match_rate": 0.6470588235294118
+      },
+      "profile:small": {
+        "samples": 11,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.9090909090909091,
+        "exact_match_rate": 0.36363636363636365
+      },
+      "profile:tall": {
+        "samples": 5,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.4
+      },
+      "profile:wide": {
+        "samples": 7,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.8571428571428571,
+        "exact_match_rate": 0.2857142857142857
+      },
+      "asset_category:BENCH": {
+        "samples": 4,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:BOX": {
+        "samples": 3,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.3333333333333333,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:BRIDGE": {
+        "samples": 6,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:CAPSULE": {
+        "samples": 8,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.5
+      },
+      "asset_category:CART": {
+        "samples": 5,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.4
+      },
+      "asset_category:CONE": {
+        "samples": 11,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.9090909090909091
+      },
+      "asset_category:CYLINDER": {
+        "samples": 10,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.7
+      },
+      "asset_category:DOORWAY": {
+        "samples": 5,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.8
+      },
+      "asset_category:SPHERE": {
+        "samples": 9,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.6666666666666666
+      },
+      "asset_category:STAIRS": {
+        "samples": 7,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 1.0
+      },
+      "asset_category:TABLE": {
+        "samples": 5,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.2,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TOWER": {
+        "samples": 9,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.8888888888888888,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TRAFFIC_CONE": {
+        "samples": 5,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.6
+      },
+      "asset_category:TREE": {
+        "samples": 6,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 1.0
+      },
+      "asset_category:WALL": {
+        "samples": 3,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.6666666666666666
+      },
+      "asset_category:WEDGE": {
+        "samples": 4,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 1.0
+      }
+    }
+  },
+  "challenge_v2_v2": {
+    "valid_rate": 1.0,
+    "compiled_rate": 1.0,
+    "category_correct_rate": 0.75,
+    "exact_match_rate": 0.3333333333333333,
+    "samples": 12,
+    "mean_inference_seconds": 0.7711204250002387,
+    "extent_mae_m_correct_category": 0.3566926125325649,
+    "extent_mae_sample_count": 9,
+    "groups": {
+      "language:en": {
+        "samples": 6,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.8333333333333334,
+        "exact_match_rate": 0.3333333333333333
+      },
+      "language:es": {
+        "samples": 6,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.6666666666666666,
+        "exact_match_rate": 0.3333333333333333
+      },
+      "profile:challenge": {
+        "samples": 12,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.75,
+        "exact_match_rate": 0.3333333333333333
+      },
+      "asset_category:CAPSULE": {
+        "samples": 2,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 1.0
+      },
+      "asset_category:CART": {
+        "samples": 2,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TABLE": {
+        "samples": 2,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TOWER": {
+        "samples": 2,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.0
+      },
+      "asset_category:TREE": {
+        "samples": 2,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 0.5,
+        "exact_match_rate": 0.5
+      },
+      "asset_category:WEDGE": {
+        "samples": 2,
+        "valid_rate": 1.0,
+        "compiled_rate": 1.0,
+        "category_correct_rate": 1.0,
+        "exact_match_rate": 0.5
+      }
+    }
+  }
+}

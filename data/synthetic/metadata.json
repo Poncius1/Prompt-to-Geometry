@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "sizes": {
+    "train": 2400,
+    "validation": 300,
+    "test": 300
+  }
+}

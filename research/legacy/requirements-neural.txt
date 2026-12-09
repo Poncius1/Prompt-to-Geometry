@@ -1,0 +1,2 @@
+diffusers==0.35.1
+fast-simplification>=0.1.9,<1

@@ -1,0 +1,67 @@
+FORGE3D CHECKPOINT 02 — PATCH
+
+Close Gradio and any training process. Make a backup or commit the existing source.
+Extract the ZIP directly over the existing Forge3D directory (app.py at its root).
+Accept replacement of source files. Keep .venv, artifacts, data and .git unchanged.
+No weights or generated datasets are included. Existing v1 model and results are preserved.
+Use the existing Python 3.12 environment. No need to run setup.ps1 again.
+
+  .\.venv\Scripts\Activate.ps1
+  python -m pytest -q
+  python -m forge3d.dataset_v2 --count 10000
+  python train.py --version 2 --smoke --batch-size 2
+  python train.py --version 2 --epochs 2 --batch-size 4 --accumulation 4
+
+If time is tight use --count 6000 BEFORE training (never change data during a run).
+If CUDA OOM occurs use --batch-size 2 --accumulation 8. FP32 is default.
+V2 initializes from the existing v1 weights; --from-base starts from Google FLAN-T5.
+Smoke checkpoints are separate from the full model. V2 weights: artifacts/models/forge3d-t5-v2.
+V2 training history: artifacts/checkpoints_v2/history.json.
+
+  python evaluate.py --version 2 --model v1 --limit 100
+  python evaluate.py --version 2 --model v2 --limit 100
+  python evaluate.py --version 2 --model v2 --challenge
+  python plot_training.py --version 2
+  python app.py
+
+V2 test results: artifacts/experiments_v2. Challenge results: artifacts/challenge_v2.
+The DSL category_correct metric compares command sequences, NOT human semantic accuracy.
+Challenge labels use our canonical defaults; alternative dimensions can be plausible.
+For open/partial prompts some canonical targets repeat across splits by design.
+Explicit parameter tuples are separated; templates differ. This tests language transfer
+and parameter interpolation, not generalization to unseen object families.
+Composition data includes table, bench, bridge, tower built from existing primitives.
+Kenney/Text2Shape/ShapeAssembly are research references only, not training data.
+
+OPTIONAL MODELS — stop Gradio/training before installing or running GPU models.
+Qwen 1.5B is loaded through existing Transformers on first selection; no extra API.
+Shap-E requires additional dependencies:
+  python -m pip install -r requirements-neural.txt
+  python -m pip check
+  python app.py
+Select Shap-E (English); it uses local diffusion weights, not a commercial API.
+Model downloads need Internet and disk space. Spanish is supported by training data
+and Qwen instructions; Shap-E is English-only in this patch (no translator).
+Shap-E uses model-space units, and its meshes may be non-watertight. Triangle
+simplification is optional and can discard appearance details. Set budget 0 to disable.
+  python compare_neural.py --limit 3 --steps 32 --budget 2000
+This reports actual success, time, triangles and file size for identical English prompts.
+Visual fidelity still requires manual inspection. No model accuracy is assumed.
+
+Manual examples appear only in Manual DSL. To edit generated DSL, copy it first,
+select Manual DSL and paste it into the input; the mode change clears old results.
+The default mode selects v2 if present, otherwise v1. Base T5 is a research baseline.
+The generated program is never executed as Python. The parser rejects invalid syntax.
+
+References:
+https://huggingface.co/google/flan-t5-small
+https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
+https://huggingface.co/openai/shap-e
+https://huggingface.co/docs/diffusers/v0.35.0/en/using-diffusers/shap-e
+https://arxiv.org/abs/2009.08026 (ShapeAssembly)
+https://text2shape.stanford.edu/
+https://kenney.nl/assets/prototype-kit
+
+Validation of this patch: geometry, dataset generation and UI construction tested.
+GPU training, model downloads, actual Qwen/Shap-E inference and browser behavior
+must be verified on the target machine. This is not a production-ready general 3D model.

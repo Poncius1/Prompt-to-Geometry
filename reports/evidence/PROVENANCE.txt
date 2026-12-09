@@ -1,0 +1,4 @@
+Original user-provided screenshots and CSV. No new model inference was performed to assemble this package.
+shap_e_v4.csv: manually transcribed from the four screenshots ending 013713, 013753, 013831, 013906 respectively. Different prompts, seeds and settings; descriptive pilot, not a controlled model comparison.
+The v3 challenge measures semantic plans for 14 supported and 4 unsupported prompts, not visual fidelity. The synthetic test has 181 supported and 19 unsupported prompts. The legacy proxy measures primitive signatures only.
+Earlier screenshots document failures as well as successes. Do not present procedural reference images as neural predictions. All human ratings in future benchmark CSVs must be supplied by reviewers.

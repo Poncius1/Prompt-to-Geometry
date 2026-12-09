@@ -1,0 +1,96 @@
+
+# ========================================
+# Pons3D - Git Ignore
+# ========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and development cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Generated artifacts and training outputs
+artifacts/
+checkpoints/
+outputs/
+runs/
+wandb/
+logs/
+lightning_logs/
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.h5
+*.pkl
+*.pickle
+
+# Generated 3D assets
+*.glb
+*.gltf
+*.obj
+*.mtl
+*.stl
+*.fbx
+*.ply
+*.blend
+*.blend1
+
+# Machine learning caches
+.cache/
+huggingface/
+hf_cache/
+torch_cache/
+
+# Compressed files and backups
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bak
+*_backup.py
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# Temporary files
+*.tmp
+*.log
+*.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,14 @@
+PONS3D — suggested 15–20 minute presentation
+
+1. Motivation (1–2 min): lightweight game assets, controlled dimensions, local inference, accessibility in Spanish and English.
+2. Research question (1 min): how does a specialized semantic-plan Transformer compare to a general instructive Transformer and pretrained latent diffusion for generation of game asset candidates?
+3. Architecture (2 min): tokenization → T5 encoder-decoder → semantic plan → validation → procedural geometry; Qwen decoder-only → same plan; Shap-E text encoder → latent diffusion prior → implicit renderer → mesh. Shared export/metrics and QEM for neural geometry.
+4. Dataset (2 min): v1 3k, v2 10k, v3 24k raw bilingual records; explicit dimensions, partial/default, size adjectives, colors, unsupported. Show raw vs unique counts; synthetic templates and canonical defaults overlap. Kenney is a visual reference only.
+5. Training (2 min): supervised sequence-to-sequence cross-entropy; pretrained v2 initialization; exact training parameters and loss curves from local artifacts. v3 plans shorter than v2 primitive sequences; architectural ablation is not isolated unless comparing under controlled settings.
+6. Results v1 vs v2 (2 min): use historical figures 01–03, with same 100 prompts; old metric is primitive signature proxy, not semantic accuracy. Show challenge n=12 and its limits.
+7. v3 evaluation (2 min): use report.py outputs only after local training. Supported category, compile rate, exact plan, abstention and human visual ratings. No fabricated performance values.
+8. Diffusion comparison (2 min): historical pilot 252 vs 56,684→2,000 triangles; caution single sample and uncalibrated latency. Use fresh matched benchmark and actual GLB previews for final comparison.
+9. Live demo (3 min): Spanish house or chest with Pons3D; English dragon with Shap-E; show unsupported dragon in Pons3D rather than misleading successful bench. Edit dimensions in plan; compare 2K and 10K triangle settings. Keep fallback screenshots of real outputs.
+10. Discussion (1–2 min): valid syntax ≠ semantic fidelity; finite procedural family catalog; no textured production-quality guarantee; Shap-E nonmetric scale and topology; future image-to-3D, data from annotated assets, constrained decoding and perceptual evaluation.
+
+Files: historical/ contains prior actual measurements; procedural_reference.png is recipe output, not trained v3 inference; dataset_v3_summary.json is data generation statistics, not model performance.

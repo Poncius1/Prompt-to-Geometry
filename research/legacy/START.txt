@@ -1,0 +1,63 @@
+FORGE3D — CHECKPOINT 01
+Windows / Python 3.11 / RTX 2060 Super
+
+1. Open this folder in VS Code. In PowerShell run:
+   powershell -ExecutionPolicy Bypass -File .\setup.ps1
+
+2. Use the environment directly (activation is optional):
+   .\.venv\Scripts\python.exe app.py
+   Open http://127.0.0.1:7860 (or the URL printed in the terminal).
+   Choose Manual DSL, select an example and click Generate asset.
+   This checks the geometry pipeline without loading any AI model.
+
+3. Generate the dataset and run a 10-update training smoke test:
+   .\.venv\Scripts\python.exe -m forge3d.dataset
+   .\.venv\Scripts\python.exe train.py --smoke --batch-size 2
+
+4. Close the UI before training. Run full fine-tuning:
+   .\.venv\Scripts\python.exe train.py --epochs 3 --batch-size 4
+   If CUDA runs out of memory, try --batch-size 2 --accumulation 8.
+   If needed, use --epochs 1 for a first real checkpoint.
+   The smoke checkpoint is separate from the final model.
+   Run the UI again after training, choose Fine-tuned T5, and enter a prompt.
+
+5. Compare the pretrained and trained models on held-out data:
+   .\.venv\Scripts\python.exe evaluate.py --model both --limit 48
+   See artifacts/experiments/*.csv and *_summary.json.
+   Training curves are recorded in artifacts/checkpoints/history.json.
+
+Example prompts (initial domain, explicit parameters, English):
+Create a ramp with horizontal length 4 m, width 2 m, 30 degree incline.
+Create a low poly pine tree with height 3 m, radius 1 m, 3 layers.
+Create a wall with width 4 m, height 3 m, thickness 0.3 m.
+Create a four-wheel wooden cart with body length 2 m, body width 1 m, height 1 m.
+Create a capsule with radius 0.3 m, height 1.8 m.
+
+The model learns a compact DSL; complex object macros are procedural recipes.
+Training data contains one command per prompt, explicit parameters, and English.
+Multi-command DSL is supported manually but not yet learned. Arbitrary open-domain
+assets, missing dimensions and Spanish prompts are not promised. Invalid model
+output is displayed, never silently replaced by a hardcoded asset.
+
+Coordinate convention: Z-up, meters, centered local bounding box, XYZ extrinsic
+rotations in degrees. Grounding shifts the scene vertically to its base. GLB
+exports Y-up; OBJ stays Z-up. CART length/width refer to its body, not the full
+wheel span. TREE radius is widest foliage radius. CAPSULE height is total height.
+Meshes consist of independent parts, not boolean-unioned solids. GLB preserves
+components and colors; OBJ is a flattened geometry fallback. Low triangle counts
+are not a guarantee of runtime rendering performance.
+
+Data and weights are generated/downloaded locally. No API key or paid service.
+First model download requires internet. Base: google/flan-t5-small (Apache 2.0).
+No pretrained/fine-tuned weights are bundled. Shap-E is deferred to checkpoint 02.
+
+Reference docs:
+https://pytorch.org/get-started/previous-versions/
+https://huggingface.co/google/flan-t5-small
+https://huggingface.co/docs/transformers/v4.55.4/en/main_classes/trainer
+https://trimesh.org/trimesh.creation.html
+https://www.gradio.app/docs/gradio/model3d
+https://arxiv.org/abs/2009.08026 (ShapeAssembly)
+https://kenney.nl/assets/prototype-kit (optional external reference, not training data)
+
+Optional: run plot_training.py after training to export loss.png.

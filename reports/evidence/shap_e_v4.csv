@@ -1,0 +1,5 @@
+asset,original_triangles,final_triangles,inference_s,processing_s,seed,steps,guidance,watertight
+Dragon,66640,5000,6.83,0.28,39,32,10,false
+Sports car,81736,10000,7.09,0.24,39,32,10,false
+Medieval house,238084,10000,8.63,0.63,39,32,10,false
+Robot,93988,10000,5.50,0.27,34,24,6,false

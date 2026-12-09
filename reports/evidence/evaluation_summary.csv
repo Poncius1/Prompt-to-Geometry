@@ -1,0 +1,5 @@
+﻿experiment,backend,samples,supported_samples,unsupported_samples,supported_valid_rate,supported_compile_rate,supported_category_accuracy,supported_exact_plan_rate,unsupported_recall,supported_false_abstain_rate,guarded_compile_rate,legacy_signature_rate,legacy_signature_samples,mean_latency_s,conditional_extent_mae_m,extent_sample_count
+experiments_v3,v3,200,181,19,1.0,1.0,1.0,0.8674033149171271,1.0,0.0,1.0,1.0,120,0.2860949034999794,0.018364128141620507,181
+challenge_v3,v2,18,14,4,1.0,1.0,,,0.0,0.0,,0.5,6,0.9216405055558425,0.30257777777777783,3
+challenge_v3,v3,18,14,4,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,6,0.2812645055558581,0.0,14
+challenge_v3,qwen,18,14,4,0.7857142857142857,0.7857142857142857,0.7142857142857143,0.2857142857142857,0.75,0.0,0.7142857142857143,0.6666666666666666,6,0.9867290833329511,0.20026666666666668,10
