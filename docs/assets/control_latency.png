@@ -1,0 +1,4 @@
+﻿experiment,model,valid_rate,compiled_rate,category_correct_rate,exact_match_rate,samples,mean_inference_seconds,extent_mae_m_correct_category,extent_mae_sample_count
+synthetic_v2,v1,0.21,0.21,0.15,0.09,100,0.2854325260000041,0.10567999999999997,15
+synthetic_v2,v2,1.0,1.0,0.93,0.55,100,0.5191059100002531,0.1973584229390681,93
+challenge_v2,v2,1.0,1.0,0.75,0.3333333333333333,12,0.7711204250002387,0.3566926125325649,9

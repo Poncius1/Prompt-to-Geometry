@@ -1,0 +1,6 @@
+seed,guidance,steps,inference_seconds,original_triangles,optimized_triangles,processing_seconds,watertight,glb_bytes,path,fidelity,visual_quality
+42,5,32,10.5604972000001,257580,10000,1.7102089999971213,False,200804,neural_studio/30e537ba8113481687131426a90df0ec/candidate_1/optimized_10000_1/asset.glb,,
+42,8,32,6.842764699998952,259796,10000,1.1307802999945125,False,200596,neural_studio/b2f0578a69204dd5950776e2c3fe7111/candidate_1/optimized_10000_1/asset.glb,,
+42,12,32,6.842486499997904,267280,10000,1.1280046999963815,False,199796,neural_studio/4a356bbddb884e8e9aa4a062e35c81d1/candidate_1/optimized_10000_1/asset.glb,,
+43,8,32,6.647306900005788,198204,10000,0.828861699999834,False,201140,neural_studio/e057342b4b9e4abeb1080fcea823f86f/candidate_1/optimized_10000_1/asset.glb,,
+44,8,32,6.725626200000988,283124,10000,1.4375614000018686,False,200836,neural_studio/871b0294bcdf4a78a6396073e4dae2f2/candidate_1/optimized_10000_1/asset.glb,,

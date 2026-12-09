@@ -1,0 +1,11 @@
+﻿captura,modelo,prompt,triangulos_finales,segundos_mostrados,dispositivo
+cart_v1,T5 v1,Create a small wooden cart.,252,7.94,CPU
+cart_v2,T5 v2,Create a small wooden cart.,252,5.65,CPU
+cart_v3,T5 v3,Create a small wooden cart.,572,5.67,CPU
+chest_es,T5 v3,Crea un cofre de madera con detalles dorados.,140,0.84,CPU
+chest_en,T5 v3,A wooden treasure chest with golden metal bands.,140,0.49,CPU
+car,Shap-E,A bright red vintage sports car with four black wheels and dark windows.,10000,13.21,GPU
+barrel,Shap-E,A wooden barrel with two dark metal rings.,10000,7.62,GPU
+tree,Shap-E,A stylized tree with a thick brown trunk and a large bright green canopy.,10000,6.63,GPU
+dragon,Shap-E,A cute bright green cartoon dragon with two large wings and a long tail.,10000,7.20,GPU
+robot,Shap-E,"A cute white and orange robot with a round head, two arms and two legs.",10000,7.36,GPU
